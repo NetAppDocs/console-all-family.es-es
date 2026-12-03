@@ -18,16 +18,17 @@ product-family:
   - title: NetApp Console implementación local
     tags: console-local
   tiles:
-  - title: Conoce NetApp Console y la implementación local de NetApp Console
+  - title: Compara NetApp Console y el despliegue local de NetApp Console
     url: intro-family.html
-    summary: Compara la implementación local de NetApp Console con NetApp Console.
+    summary: Descubre las diferencias entre la implementación local de NetApp Console
+      y NetApp Console.
     tags: all, console, console-local
-  - title: NetApp Console
+  - title: Conoce la NetApp Console
     url: "../console-family/index.html"
     summary: Descubre cómo NetApp Console te ayuda a gestionar tu entorno de almacenamiento
       en la nube híbrida.
     tags: console, all
-  - title: NetApp Console implementación local
+  - title: Conoce la implementación local de NetApp Console
     url: "../console-local-family/index.html"
     summary: Descubre cómo la implementación local de NetApp Console ofrece a los
       equipos una gestión inteligente de la flota en entornos locales desde un único
